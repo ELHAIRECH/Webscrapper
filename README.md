@@ -1,7 +1,6 @@
 # Webscrapper API
 
-FastAPI service that enriches French company records with a website, email, phone number, source, and confidence score using SerpAPI search results.
-
+FastAPI Webscraping service 
 ## Setup
 
 ```powershell
